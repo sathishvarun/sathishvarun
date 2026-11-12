@@ -1,137 +1,165 @@
 <div align="center">
 
-# Sathish Sakthivel
-### Marketing Automation & Marketing Technology Leader | AI Workflow Automation
+# Hi, I'm Sathish Sakthivel 👋
 
-**14+ Years in Technology & Marketing Operations** · **Enterprise Campaign Automation** · **CRM Integration** · **AI-Enabled Workflows**
+### Senior Marketing Automation Leader · Building AI Agents & Workflow Automation
 
-[![Marketing Automation](https://img.shields.io/badge/Marketing-Automation-0A66C2?style=for-the-badge)](https://github.com/sathishvarun)
-[![Oracle Eloqua](https://img.shields.io/badge/Oracle-Eloqua-F80000?style=for-the-badge&logo=oracle&logoColor=white)](https://www.oracle.com/)
-[![Salesforce](https://img.shields.io/badge/Salesforce-CRM-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)](https://www.salesforce.com/)
-[![GenAI](https://img.shields.io/badge/Generative_AI-Business_Automation-6C63FF?style=for-the-badge)](https://github.com/sathishvarun)
-[![Python](https://img.shields.io/badge/Python-Automation-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![n8n](https://img.shields.io/badge/n8n-Workflow_Automation-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)](https://n8n.io/)
+**14+ years in technology & marketing operations** — Oracle Eloqua · Marketo · ON24 · Cvent · Salesforce — now shipping **Generative AI, multi-agent systems and n8n automations** that solve real business problems.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-sathishvarun-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sathishvarun/)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-AI_Help_Desk-16A34A?style=for-the-badge&logo=streamlit&logoColor=white)](https://helpdesk.sathishsakthivel.tech)
+[![Portfolio](https://img.shields.io/badge/All_Projects-SE--B12-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sathishvarun/SE-B12)
 
 </div>
 
 ---
 
-##  Professional Summary
+## 🧭 At a glance
 
-I am a **marketing technology and automation professional with 14+ years of experience**, including deep hands-on experience in **marketing automation, enterprise campaign operations, CRM integration, demand generation, and marketing performance reporting**.
-
-My work sits at the intersection of marketing strategy, campaign execution, data, and technology. I have supported complex campaign operations across regions, built and optimized automation workflows, worked with CRM-connected marketing processes, and focused on improving operational efficiency and campaign performance.
-
-My core professional expertise includes **Oracle Eloqua, Salesforce CRM, campaign automation, lead and contact processes, campaign operations, and reporting**. I am now extending this foundation into **Generative AI, Python, and n8n**, exploring how AI-enabled workflows can make marketing and business operations more efficient.
-
-**My focus:** combine enterprise marketing technology experience with practical AI automation to solve real business problems—not just build isolated demos.
-
-##  Core Professional Expertise
-
-| Capability | Experience and focus |
+| | |
 |---|---|
-| **Marketing Automation** | Oracle Eloqua, campaign orchestration, automated workflows, segmentation and campaign execution |
-| **Enterprise Campaign Operations** | Campaign intake, production workflows, QA, scheduling, execution, and regional operations |
-| **CRM & Marketing Integration** | Salesforce CRM, Microsoft Dynamics integration concepts, data flow and campaign processes |
-| **Demand Generation** | Campaign operations, audience engagement, partner marketing and ABM-related workflows |
-| **Reporting & Analytics** | Power BI dashboards, Excel reporting, campaign performance measurement and operational insights |
-| **Process Optimization** | Workflow standardization, reducing repetitive manual work, operational efficiency and scalable processes |
+| 💼 **Day job** | Marketing automation & MarTech — campaign operations, CRM integration, demand gen, reporting |
+| 🤖 **Building now** | AI agents (AutoGen, CrewAI), RAG apps, n8n workflows, fine-tuned & distilled small LLMs |
+| 🚀 **Shipped live** | 2 production multi-agent apps on my own VPS with custom domains |
+| 🎓 **Program** | Social Eagle — Gen AI Architect / AI Engineering Program (Batch 12) |
+| 📫 **Reach me** | [LinkedIn](https://www.linkedin.com/in/sathishvarun/) |
 
-##  Selected Business Impact
+---
 
-Examples of outcomes from my professional work, subject to validation against the original project records before publication:
+## 👤 About me
 
-- **9+ Eloqua workflows automated** to streamline campaign operations.
-- **50% reduction in campaign cycle time** through workflow optimization.
-- **Up to 85% reduction in manual effort** through automation initiatives.
-- Contributed to CRM and campaign process improvements, reporting, and demand-generation initiatives.
+I'm a **marketing technology and automation professional with 14+ years of experience** across enterprise campaign operations, marketing automation platforms, CRM integration, demand generation and performance reporting.
 
-> Keep only metrics you can confidently substantiate and are permitted to share publicly. Avoid disclosing confidential employer, customer, campaign, or regional performance information.
+My work sits where **marketing strategy, data and technology meet**. I've run complex, multi-region campaign operations, built and optimized automation workflows, and focused on removing repetitive manual work at scale.
 
-##  AI & Workflow Automation
+Today I'm extending that foundation into **Generative AI, Python and agentic automation** — building working, deployed tools rather than isolated demos.
 
-I am applying my operations mindset to practical AI and automation projects. My current hands-on learning areas include:
+### 📈 Selected business impact
 
-- **Generative AI:** exploring LLM capabilities and business use cases.
-- **n8n:** workflow orchestration, triggers, integrations and AI-assisted processing.
-- **Python:** automation scripts, file handling and repetitive-task automation.
-- **LangChain:** learning components and patterns for LLM-powered applications.
-- **Playwright & PyAutoGUI:** browser and desktop automation experiments.
-- **APIs and integrations:** connecting systems and moving information between workflow steps.
+- ⚙️ **9+ Eloqua workflows automated** to streamline campaign operations
+- ⏱️ **50% reduction in campaign cycle time** through workflow optimization
+- 🙌 **Up to 85% reduction in manual effort** through automation initiatives
+- 🔗 CRM and campaign process improvements, reporting and demand-generation initiatives
 
-My goal is to build reliable, documented examples that connect AI capabilities to real operational needs such as campaign support, data preparation, reporting, lead workflows, and repetitive business processes.
+---
 
-##  Project Portfolio
+## ⭐ Featured projects
 
-### [SE-B12 — AI Learning & Assignments](https://github.com/sathishvarun/SE-B12)
+### 🎧 [SK Soft Technology AI Help Desk](https://github.com/sathishvarun/SE-B12/tree/main/Week5/smart-helpdesk-agents) — **[Live ↗](https://helpdesk.sathishsakthivel.tech)**
+Multi-agent employee help desk. A **Router Agent** splits each question by team, team agents answer **only from company policies (ChromaDB RAG)**, sensitive answers go through **human-in-the-loop approval**, and every question is logged as a ticket. Dockerised and deployed on a VPS with Nginx/Traefik.
+`AutoGen` `ChromaDB` `Streamlit` `Docker` `VPS`
 
-My hands-on AI learning repository, including exercises such as LangChain components.
+### 🛎️ [AI Customer Support Desk](https://github.com/sathishvarun/SE-B12/tree/main/Week5/support-desk-project) — **[Live ↗](https://support.sathishsakthivel.tech)**
+Three agents in sequence: one answers from model knowledge, one searches the live web with sources, one records the ticket and returns both answers to the customer.
+`AutoGen` `Serper` `Streamlit`
 
-**Portfolio improvement focus:** clear assignment descriptions, setup instructions, example outputs, and notes on what was tested and learned.
+### 📣 [Marketing AI Assistant](https://github.com/sathishvarun/SE-B12/tree/main/Week6/Day1-Day2/Marketing_AI_Assistant)
+A domain-adapted **Qwen2.5 model fine-tuned with LoRA** on marketing-operations knowledge (incl. Eloqua), grounded with **RAG**, served via **FastAPI** with a Streamlit UI and an evaluation / adapter-comparison suite.
+`PEFT/LoRA` `Transformers` `RAG` `FastAPI`
 
-### n8n Workflow Automation
+### 🧪 [SLM Distillation: Teacher → Student](https://github.com/sathishvarun/SE-B12/tree/main/Week6/Day3-Day4/slm-distillation)
+Knowledge distillation from SmolLM2-360M (teacher) into SmolLM2-135M (student), trained on Apple Silicon and served as a REST API.
+`Distillation` `PyTorch (MPS)` `FastAPI`
 
-A developing project area for workflow integrations and trigger-based automation, including Slack and Telegram experiments.
+### 🎵 [Spotify-style Hybrid Music Search](https://github.com/sathishvarun/SE-B12/tree/main/Offline%20Session/Live%20Session%2024-10-2026/spotify-hybrid-search)
+Keyword + semantic **hybrid search** over a music catalog with a Qdrant vector DB, FastAPI backend and Streamlit frontend — all in Docker Compose.
+`Qdrant` `Hybrid Search` `Docker Compose`
 
-**Documentation focus:** workflow purpose, node sequence, credentials setup without exposing secrets, sample input/output, and testing status. Add a direct repository link once the correct repository is confirmed.
+---
 
-### Python Automation
+## 🗂️ Full project catalog
 
-A developing project area for scripts and practical automation exercises.
+All code lives in **[SE-B12](https://github.com/sathishvarun/SE-B12)**, organised week by week.
 
-**Documentation focus:** prerequisites, dependencies, how to run each script, expected output, screenshots, and limitations.
+### 🤖 Multi-agent systems
+| Project | What it does | Stack |
+|---|---|---|
+| [AI Help Desk](https://github.com/sathishvarun/SE-B12/tree/main/Week5/smart-helpdesk-agents) | Router + team agents, policy RAG, human approval, ticketing — **live** | AutoGen, ChromaDB, Docker |
+| [AI Customer Support Desk](https://github.com/sathishvarun/SE-B12/tree/main/Week5/support-desk-project) | Knowledge + web-search + ticket agents — **live** | AutoGen, Serper |
+| [SK Support Hub](https://github.com/sathishvarun/SE-B12/tree/main/Week5/Day3/autogen-support-hub) | 1 head agent routing to 5 department agents (IT, HR, Finance, Sales, Marketing) | AutoGen, Streamlit |
+| [Weather News Agent](https://github.com/sathishvarun/SE-B12/tree/main/Week5/Day2/weather-news-agent) | Tool-calling agent returning a 3-line city weather brief | AutoGen, wttr.in, DDG |
+| [HR Assistant Agent](https://github.com/sathishvarun/SE-B12/tree/main/Week5/Day1/hr-agent) | First AutoGen agent — writes job descriptions, web + CLI | AutoGen, FastAPI |
+| [Customer Support Crew](https://github.com/sathishvarun/SE-B12/tree/main/Week4/Day5/support-agent) | RAG → web → escalation ticket; answered tickets feed the knowledge base | CrewAI, SQLite |
+| [Tech Newsletter Crew](https://github.com/sathishvarun/SE-B12/tree/main/Week4/Day4) | Researcher + Writer agents produce a 5-line tech newsletter | CrewAI, Serper |
+| [Travel Planner Agent](https://github.com/sathishvarun/SE-B12/tree/main/Week4/Day3) | Recommends 3 places to visit in any city with tips | CrewAI |
 
-### Browser Automation
+### 🔄 n8n workflow automation
+| Project | What it does |
+|---|---|
+| [n8n AI Agent Workflows](https://github.com/sathishvarun/SE-B12/tree/main/Week4/Day2) | LinkedIn post writer + reviewer with human approval, Gmail chat agent, Tamil Nadu weather Telegram bot |
+| [Telegram AI Agents](https://github.com/sathishvarun/SE-B12/tree/main/Week4/Day1) | Amazon shopping assistant and multi-agent Telegram bots with memory & Google Workspace |
+| [AI ETL — Employee Data Cleaning](https://github.com/sathishvarun/SE-B12/tree/main/Week3/Day3/N8N%20P1) | Excel → AI cleaning rules → JavaScript → reviewed Excel output |
+| [AI Data Routing Workflow](https://github.com/sathishvarun/SE-B12/tree/main/Week3/Day3/Workflow2) | AI cleaning + conditional split into Full-time / Contractor files |
+| [n8n Setup & First Workflow](https://github.com/sathishvarun/SE-B12/tree/main/Week3/Day2) | Self-hosted n8n on Hostinger, first verified workflow |
 
-A developing project area for Playwright experiments involving browser navigation and data extraction.
+### 📚 RAG, LLM apps & fine-tuning
+| Project | What it does |
+|---|---|
+| [Marketing AI Assistant](https://github.com/sathishvarun/SE-B12/tree/main/Week6/Day1-Day2/Marketing_AI_Assistant) | LoRA fine-tuned Qwen2.5 + RAG + FastAPI + evaluation |
+| [SLM Distillation](https://github.com/sathishvarun/SE-B12/tree/main/Week6/Day3-Day4/slm-distillation) | Teacher → student model distillation, served via API |
+| [Hybrid Music Search](https://github.com/sathishvarun/SE-B12/tree/main/Offline%20Session/Live%20Session%2024-10-2026/spotify-hybrid-search) | Keyword + vector search with Qdrant, Dockerised |
+| [Graph RAG + Guardrails](https://github.com/sathishvarun/SE-B12/tree/main/Week3/Day1) | Neo4j knowledge graph Q&A with toxic-language guardrails |
+| [SK Mini Mart Shopping Assistant](https://github.com/sathishvarun/SE-B12/tree/main/Week2/Day5) | Conversational RAG shopping assistant with chat memory |
+| [Multi-PDF RAG Assistant](https://github.com/sathishvarun/SE-B12/tree/main/Week2/Day4) | Upload several business PDFs and chat across them |
+| [Traced RAG Pipeline](https://github.com/sathishvarun/SE-B12/tree/main/Week2/Day3) | LangChain ingestion → Chroma → retrieval, with tracing |
+| [Prompt Engineering](https://github.com/sathishvarun/SE-B12/tree/main/Week2/Day1) | Prompting techniques with a meal-plan case study |
 
-**Documentation focus:** clear use cases, safe test data, setup steps, and reproducible examples.
+### 🐍 Python automation & foundations
+| Project | What it does |
+|---|---|
+| [Employee Data ETL (Python + AI)](https://github.com/sathishvarun/SE-B12/tree/main/Week3/Day3/AI%20Autmation%20using%20Python) | Clean & validate Excel records; privacy-safe AI normalisation |
+| [Feedback Sentiment Automation](https://github.com/sathishvarun/SE-B12/tree/main/Week3/Day4) | Classify reviews and draft customer replies with OpenAI |
+| [News Headlines Scraper](https://github.com/sathishvarun/SE-B12/tree/main/Week3/Day5) | Top-5 BBC headlines with requests + BeautifulSoup, Docker run |
+| [FastAPI & Streamlit basics](https://github.com/sathishvarun/SE-B12/tree/main/Week1/Day4) | First REST API and UI |
+| [Local models with Ollama / Transformers](https://github.com/sathishvarun/SE-B12/tree/main/Week1/Day5) | Running models locally |
 
-> The `SE-B12` link above is the known repository. The other areas are portfolio categories, not claims that separate repositories already exist. Link them only after confirming the actual repositories and implementation status.
+---
 
-##  Technology Stack
+## 🛠️ Tech stack
 
-**Professional marketing technology**
-- Oracle Eloqua
-- Salesforce CRM
-- Marketing automation and campaign operations
-- Demand generation and marketing workflows
-- Power BI and Microsoft Excel
-- CRM integration and reporting processes
+**Marketing technology**
+![Eloqua](https://img.shields.io/badge/Oracle_Eloqua-F80000?style=flat-square&logo=oracle&logoColor=white)
+![Marketo](https://img.shields.io/badge/Marketo-5C4C9F?style=flat-square&logo=adobe&logoColor=white)
+![ON24](https://img.shields.io/badge/ON24-1E3A8A?style=flat-square)
+![Cvent](https://img.shields.io/badge/Cvent-00A3E0?style=flat-square)
+![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=flat-square&logo=salesforce&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 
-**AI and automation — current hands-on development**
-- Python
-- n8n
-- Generative AI and LLM workflows
-- LangChain learning exercises
-- Playwright
-- PyAutoGUI
-- API and workflow integration concepts
+**AI & agents**
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![AutoGen](https://img.shields.io/badge/AutoGen-0078D4?style=flat-square&logo=microsoft&logoColor=white)
+![CrewAI](https://img.shields.io/badge/CrewAI-FF5A50?style=flat-square)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 
-##  How I Approach Projects
+**Automation, data & deployment**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=flat-square)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square)
+![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 
-I aim to make every project easy for another person to understand and reproduce:
+---
 
-1. **Business problem:** what task or operational challenge is being addressed?
-2. **Solution design:** what workflow or automation is proposed?
-3. **Implementation:** what tools, nodes, libraries or APIs are used?
-4. **Setup and usage:** how can someone safely run the example?
-5. **Evidence:** what sample output or screenshot demonstrates the result?
-6. **Validation:** what works, what has been tested, and what remains to improve?
+## 🎯 What I'm building toward
 
-##  What I'm Building Toward
+Combining **enterprise marketing automation expertise with AI-enabled business process automation** — campaign operations, CRM-connected workflows, lead processing, data preparation, reporting and productivity.
 
-I am focused on combining **marketing automation expertise with AI-enabled business process automation**—especially in campaign operations, CRM-connected workflows, data preparation, reporting, and productivity.
-
-I welcome conversations about marketing technology, marketing automation leadership, CRM operations, AI workflow automation, and digital transformation.
-
-##  Connect
-
-- **GitHub:** [github.com/sathishvarun](https://github.com/sathishvarun)
-- **LinkedIn:** [linkedin.com/in/sathishvarun](https://www.linkedin.com/in/sathishvarun/)
+Happy to talk about **marketing technology leadership, marketing automation, CRM operations, AI agents and digital transformation**.
 
 <div align="center">
 
-**Enterprise marketing experience. Practical automation. Continuous innovation.**
+### 📫 Let's connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sathishvarun/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sathishvarun)
+
+**Enterprise marketing experience · Practical AI automation · Continuous innovation**
 
 </div>
