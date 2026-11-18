@@ -10,6 +10,7 @@ Now building **AI agents, RAG assistants and n8n automations** for real business
 📍 Bengaluru, India
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sathishvarun-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sathishvarun/)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Virundhu-0C3B2E?style=for-the-badge&logo=react&logoColor=F8B62D)](https://virundhu.sathishsakthivel.tech)
 [![Live Demo](https://img.shields.io/badge/Live_Demo-AI_Help_Desk-16A34A?style=for-the-badge&logo=streamlit&logoColor=white)](https://helpdesk.sathishsakthivel.tech)
 [![Projects](https://img.shields.io/badge/All_Projects-SE--B12-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sathishvarun/SE-B12)
 
@@ -90,6 +91,10 @@ I combine my marketing operations background with **Generative AI and automation
 
 ## ⭐ Featured (live demos)
 
+### 🍃 [Virundhu — every guest, heard](https://github.com/sathishvarun/SE-B12/tree/main/Virundhu) — **[Try it live ↗](https://virundhu.sathishsakthivel.tech)**
+A full **review-intelligence SaaS for Tamil Nadu restaurants**: Google, Zomato, Swiggy and QR-code reviews in one inbox, read by an LLM in **Tamil, Tanglish and English**, food-safety complaints alerted within a minute, reply drafts in the guest's language, a **Quick help** chat that answers from the product guide and hands over to a person, Google sign-in, subscription billing with GST invoices, DPDP-compliant privacy, and an admin console for revenue, support and audit. [Product story ↗](https://github.com/sathishvarun/SE-B12/blob/main/Virundhu/PRODUCT_STORY.md)
+`FastAPI` `PostgreSQL` `Redis/ARQ` `LangChain` `React 19` `TypeScript` `Tailwind` `Docker` `Traefik`
+
 ### 🎧 [AI Help Desk](https://github.com/sathishvarun/SE-B12/tree/main/Week5/smart-helpdesk-agents) — **[Try it live ↗](https://helpdesk.sathishsakthivel.tech)**
 A **Router Agent** splits each question by team. Team agents answer **only from company policies (RAG)**, sensitive answers wait for **human approval**, and every question is logged as a ticket. Dockerised on a VPS.
 `AutoGen` `ChromaDB` `Streamlit` `Docker` `Nginx`
@@ -130,6 +135,7 @@ A **Qwen2.5 model fine-tuned with LoRA** on marketing-operations knowledge (incl
 ### 📚 RAG & LLM apps — LangChain, Streamlit, vector databases
 | Project | What it does |
 |---|---|
+| [Virundhu](https://github.com/sathishvarun/SE-B12/tree/main/Virundhu) | Restaurant review SaaS: structured LLM tagging, multilingual replies, grounded help chat, alerts, billing — **live** |
 | [Multi-PDF RAG Assistant](https://github.com/sathishvarun/SE-B12/tree/main/Week2/Day4) | Upload several business PDFs and chat across all of them |
 | [SK Mini Mart Shopping Assistant](https://github.com/sathishvarun/SE-B12/tree/main/Week2/Day5) | Conversational RAG shopping assistant with chat memory |
 | [Graph RAG + Guardrails](https://github.com/sathishvarun/SE-B12/tree/main/Week3/Day1) | Neo4j knowledge-graph Q&A with toxic-language guardrails |
