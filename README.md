@@ -10,6 +10,7 @@ Now building **AI agents, RAG assistants and n8n automations** for real business
 📍 Bengaluru, India
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sathishvarun-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sathishvarun/)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Kalam-6D1131?style=for-the-badge&logo=fastapi&logoColor=F2B705)](https://kalam.sathishsakthivel.tech)
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Virundhu-0C3B2E?style=for-the-badge&logo=react&logoColor=F8B62D)](https://virundhu.sathishsakthivel.tech)
 [![Live Demo](https://img.shields.io/badge/Live_Demo-AI_Help_Desk-16A34A?style=for-the-badge&logo=streamlit&logoColor=white)](https://helpdesk.sathishsakthivel.tech)
 [![Projects](https://img.shields.io/badge/All_Projects-SE--B12-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sathishvarun/SE-B12)
@@ -91,6 +92,10 @@ I combine my marketing operations background with **Generative AI and automation
 
 ## ⭐ Featured (live demos)
 
+### 🧭 [Kalam — know your competitors before you launch](https://github.com/sathishvarun/SE-B12/tree/main/Kalam) — **[Try it live ↗](https://kalam.sathishsakthivel.tech)**
+Competitor research for Tamil Nadu founders by a **CrewAI hierarchical crew**: a **Manager agent** briefs four agents (Market Researcher, Review Analyst, Strategy Analyst, Report Writer), checks their work with guardrails and sends weak work back. Founders watch the agents live and get a 6-section report where **every price has a source**, with share links, two-city comparison, fresh re-runs and an admin view of Claude + SerpApi cost per report.
+`CrewAI` `Claude` `SerpApi` `FastAPI` `SQLite` `Docker` `Traefik`
+
 ### 🍃 [Virundhu — every guest, heard](https://github.com/sathishvarun/SE-B12/tree/main/Virundhu) — **[Try it live ↗](https://virundhu.sathishsakthivel.tech)**
 A full **review-intelligence SaaS for Tamil Nadu restaurants**: Google, Zomato, Swiggy and QR-code reviews in one inbox, read by an LLM in **Tamil, Tanglish and English**, food-safety complaints alerted within a minute, reply drafts in the guest's language, a **Quick help** chat that answers from the product guide and hands over to a person, Google sign-in, subscription billing with GST invoices, DPDP-compliant privacy, and an admin console for revenue, support and audit. [Product story ↗](https://github.com/sathishvarun/SE-B12/blob/main/Virundhu/PRODUCT_STORY.md)
 `FastAPI` `PostgreSQL` `Redis/ARQ` `LangChain` `React 19` `TypeScript` `Tailwind` `Docker` `Traefik`
@@ -114,6 +119,7 @@ A **Qwen2.5 model fine-tuned with LoRA** on marketing-operations knowledge (incl
 ### 🤖 Multi-agent AI — AutoGen & CrewAI
 | Project | What it does |
 |---|---|
+| [Kalam](https://github.com/sathishvarun/SE-B12/tree/main/Kalam) | CrewAI Manager + 4 agents: sourced competitor reports, live agent tracker, guardrails — **live** |
 | [AI Help Desk](https://github.com/sathishvarun/SE-B12/tree/main/Week5/smart-helpdesk-agents) | Router + team agents, policy RAG, human approval, ticketing — **live** |
 | [AI Customer Support Desk](https://github.com/sathishvarun/SE-B12/tree/main/Week5/support-desk-project) | Knowledge, web-search and ticket agents — **live** |
 | [SK Support Hub](https://github.com/sathishvarun/SE-B12/tree/main/Week5/Day3/autogen-support-hub) | 1 head agent routing to 5 department agents (IT, HR, Finance, Sales, Marketing) |
