@@ -12,6 +12,7 @@ Now building **AI agents, RAG assistants and n8n automations** for real business
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sathishvarun-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sathishvarun/)
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Kalam-6D1131?style=for-the-badge&logo=fastapi&logoColor=F2B705)](https://kalam.sathishsakthivel.tech)
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Virundhu-0C3B2E?style=for-the-badge&logo=react&logoColor=F8B62D)](https://virundhu.sathishsakthivel.tech)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Kanakku-5B4632?style=for-the-badge&logo=fastapi&logoColor=F4D9A0)](https://kanakku.sathishsakthivel.tech)
 [![Live Demo](https://img.shields.io/badge/Live_Demo-AI_Help_Desk-16A34A?style=for-the-badge&logo=streamlit&logoColor=white)](https://helpdesk.sathishsakthivel.tech)
 [![Projects](https://img.shields.io/badge/All_Projects-SE--B12-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sathishvarun/SE-B12)
 
@@ -92,6 +93,10 @@ I combine my marketing operations background with **Generative AI and automation
 
 ## ⭐ Featured (live demos)
 
+### 📒 [Kanakku — every கணக்கு of a small business, shop and home](https://github.com/sathishvarun/SE-B12/tree/main/Kanakku) — **[Try it live ↗](https://kanakku.sathishsakthivel.tech)** · [Demo video ↗](https://github.com/sathishvarun/SE-B12/blob/main/Kanakku/docs/Kanakku_Demo.mp4)
+A **multi-agent accounts assistant** for small shop owners built on **Microsoft AutoGen**: a Manager agent leads Planner, Coder, sandboxed Executor and Reviewer agents that answer questions from uploaded Excel/CSV and fix their own mistakes. It imports **GPay, PhonePe, Paytm and bank statements**, and six money sub-agents (expenses, income, cash book, credit, loans, savings) write a monthly report. It also keeps the petty-cash book, credit book, loans/EMIs, gold and hand loans, chit funds and bills. An **"Ask Kanakku" RAG chat** answers from the owner's own books with names masked. HTTPS, CSRF, rate limits, a sandbox with no network access, and an admin console.
+`AutoGen` `OpenAI` `RAG` `FastAPI` `SQLite` `Docker` `Traefik`
+
 ### 🧭 [Kalam — know your competitors before you launch](https://github.com/sathishvarun/SE-B12/tree/main/Kalam) — **[Try it live ↗](https://kalam.sathishsakthivel.tech)**
 Competitor research for Tamil Nadu founders by a **CrewAI hierarchical crew**: a **Manager agent** briefs four agents (Market Researcher, Review Analyst, Strategy Analyst, Report Writer), checks their work with guardrails and sends weak work back. Founders watch the agents live and get a 6-section report where **every price has a source**, with share links, two-city comparison, fresh re-runs and an admin view of Claude + SerpApi cost per report.
 `CrewAI` `Claude` `SerpApi` `FastAPI` `SQLite` `Docker` `Traefik`
@@ -119,6 +124,7 @@ A **Qwen2.5 model fine-tuned with LoRA** on marketing-operations knowledge (incl
 ### 🤖 Multi-agent AI — AutoGen & CrewAI
 | Project | What it does |
 |---|---|
+| [Kanakku](https://github.com/sathishvarun/SE-B12/tree/main/Kanakku) | AutoGen Manager + sub-agents: self-correcting data analyst, UPI statement import, money insights, RAG chat — **live** |
 | [Kalam](https://github.com/sathishvarun/SE-B12/tree/main/Kalam) | CrewAI Manager + 4 agents: sourced competitor reports, live agent tracker, guardrails — **live** |
 | [AI Help Desk](https://github.com/sathishvarun/SE-B12/tree/main/Week5/smart-helpdesk-agents) | Router + team agents, policy RAG, human approval, ticketing — **live** |
 | [AI Customer Support Desk](https://github.com/sathishvarun/SE-B12/tree/main/Week5/support-desk-project) | Knowledge, web-search and ticket agents — **live** |
